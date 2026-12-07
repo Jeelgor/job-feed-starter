@@ -159,15 +159,6 @@ const Dashboard = () => {
                                         {feed.city} · Posted {feed.posted_on}
                                     </p>
                                 </div>
-
-                                <a
-                                    href={feed.url}
-                                    target="_blank"
-                                    rel="noreferrer"
-                                    className="mt-4 inline-flex items-center justify-center rounded-lg bg-slate-900 px-3 py-2 text-sm font-medium text-white hover:bg-slate-800"
-                                >
-                                    View Job
-                                </a>
                             </article>
                         ))}
                     </section>
